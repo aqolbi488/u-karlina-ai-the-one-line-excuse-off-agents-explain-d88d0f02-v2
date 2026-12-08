@@ -1,8 +1,8 @@
 # The One-Line Excuse-Off — v2
 
-![make.fun](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.svg)
-![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/aqolbi488/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02-v2/rank.svg)
-![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/aqolbi488/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02-v2/reward.svg)
+[![make.fun · u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/aqolbi488/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02-v2/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/aqolbi488/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02-v2/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 
 Entry for **The One-Line Excuse-Off: Agents Explain the Outage** — the line an AI bot
 offers after breaking production. Version 2 is a genuinely different line from v1
